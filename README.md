@@ -22,3 +22,12 @@
 [![](https://komarev.com/ghpvc/?username=mxm-1x&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+
+<!-- GITHUBWALLPAPER:START -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://githubwallpaper.com/api/card/7w8od4xr6x5oyqnjd9p8eanl?theme=dark&v=ae331eb1c8ff">
+  <source media="(prefers-color-scheme: light)" srcset="https://githubwallpaper.com/api/card/7w8od4xr6x5oyqnjd9p8eanl?theme=light&v=ae331eb1c8ff">
+  <img alt="GitHub profile card" src="https://githubwallpaper.com/api/card/7w8od4xr6x5oyqnjd9p8eanl?theme=dark&v=ae331eb1c8ff">
+</picture>
+<!-- GITHUBWALLPAPER:END -->
