@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Contribution metrics panel pending its first sync</title>
+  <desc id="desc">A styled placeholder for GitHub activity, language mix, and a six-month contribution calendar. Lowlighter Metrics will replace this panel after its first successful run.</desc>
+  <rect width="1200" height="280" fill="#101112"/>
+  <text x="28" y="42" fill="#ed5b3e" font-family="Menlo,monospace" font-size="13" letter-spacing="2">LOWLIGHTER / METRICS</text>
+  <text x="28" y="102" fill="#f1efe9" font-family="Futura,Avenir Next,sans-serif" font-size="38">Activity, languages, calendar.</text>
+  <text x="28" y="142" fill="#b9b7b1" font-family="Avenir Next,Arial,sans-serif" font-size="17">The live contribution map will replace this card after its first successful sync.</text>
+  <rect x="28" y="180" width="240" height="34" rx="3" fill="#1a1b1c" stroke="#343637"/>
+  <circle cx="47" cy="197" r="4" fill="#ed5b3e"/>
+  <text x="61" y="202" fill="#d9d7d1" font-family="Menlo,monospace" font-size="11" letter-spacing="1.2">SYNC PENDING</text>
+  <g fill="none" stroke="#343637" stroke-width="1">
+    <rect x="28" y="237" width="12" height="12"/><rect x="48" y="237" width="12" height="12"/><rect x="68" y="237" width="12" height="12"/><rect x="88" y="237" width="12" height="12"/><rect x="108" y="237" width="12" height="12"/><rect x="128" y="237" width="12" height="12"/><rect x="148" y="237" width="12" height="12"/><rect x="168" y="237" width="12" height="12"/><rect x="188" y="237" width="12" height="12"/><rect x="208" y="237" width="12" height="12"/><rect x="228" y="237" width="12" height="12"/>
+  </g>
+  <rect x="950" y="40" width="222" height="190" rx="4" fill="#171819" stroke="#343637"/>
+  <path d="M950 84H1172" stroke="#343637"/><text x="972" y="68" fill="#b9b7b1" font-family="Menlo,monospace" font-size="11" letter-spacing="1">CONTRIBUTION CALENDAR</text>
+  <g fill="#252728">
+    <rect x="972" y="104" width="14" height="14"/><rect x="994" y="104" width="14" height="14"/><rect x="1016" y="104" width="14" height="14"/><rect x="1038" y="104" width="14" height="14"/><rect x="1060" y="104" width="14" height="14"/><rect x="1082" y="104" width="14" height="14"/><rect x="1104" y="104" width="14" height="14"/><rect x="1126" y="104" width="14" height="14"/><rect x="1148" y="104" width="14" height="14"/>
+    <rect x="972" y="126" width="14" height="14"/><rect x="994" y="126" width="14" height="14"/><rect x="1016" y="126" width="14" height="14"/><rect x="1038" y="126" width="14" height="14"/><rect x="1060" y="126" width="14" height="14"/><rect x="1082" y="126" width="14" height="14"/><rect x="1104" y="126" width="14" height="14"/><rect x="1126" y="126" width="14" height="14"/><rect x="1148" y="126" width="14" height="14"/>
+    <rect x="972" y="148" width="14" height="14"/><rect x="994" y="148" width="14" height="14"/><rect x="1016" y="148" width="14" height="14"/><rect x="1038" y="148" width="14" height="14"/><rect x="1060" y="148" width="14" height="14"/><rect x="1082" y="148" width="14" height="14"/><rect x="1104" y="148" width="14" height="14"/><rect x="1126" y="148" width="14" height="14"/><rect x="1148" y="148" width="14" height="14"/>
+    <rect x="972" y="170" width="14" height="14"/><rect x="994" y="170" width="14" height="14"/><rect x="1016" y="170" width="14" height="14"/><rect x="1038" y="170" width="14" height="14"/><rect x="1060" y="170" width="14" height="14"/><rect x="1082" y="170" width="14" height="14"/><rect x="1104" y="170" width="14" height="14"/><rect x="1126" y="170" width="14" height="14"/><rect x="1148" y="170" width="14" height="14"/>
+    <rect x="972" y="192" width="14" height="14"/><rect x="994" y="192" width="14" height="14"/><rect x="1016" y="192" width="14" height="14"/><rect x="1038" y="192" width="14" height="14"/><rect x="1060" y="192" width="14" height="14"/><rect x="1082" y="192" width="14" height="14"/><rect x="1104" y="192" width="14" height="14"/><rect x="1126" y="192" width="14" height="14"/><rect x="1148" y="192" width="14" height="14"/>
+  </g>
+</svg>
