@@ -23,7 +23,7 @@ I'm Malhar. I build across applied AI, data science, and full-stack product work
   <a href="https://github.com/mxm-1x/zomato_cloud_kitchen_sentiment_churn_">CLOUD KITCHEN ANALYTICS</a>
 </sub></p>
 
-<p><img src="assets/open-work.svg" alt="Open source and public work: personal repositories plus upstream event-display and EDM4hep contributions to HSF Phoenix." width="100%"></p>
+<p><img src="assets/opensource.svg" alt="Open source and public work: personal repositories plus upstream event-display and EDM4hep contributions to HSF Phoenix." width="100%"></p>
 <p align="center"><sub>UPSTREAM PULL REQUESTS ·
   <a href="https://github.com/HSF/phoenix/pull/1309">TRACK ENDPOINT DIRECTIONS</a> ·
   <a href="https://github.com/HSF/phoenix/pull/1308">CLUSTER ENERGY UNITS</a> ·
