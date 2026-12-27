@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
-  <title id="title">Open work</title>
-  <desc id="desc">Public projects across agentic commerce, security automation, scientific ranking, and applied analytics.</desc>
+  <title id="title">Open source and public work</title>
+  <desc id="desc">Public repositories across applied AI, security and analytics, plus upstream event-display and EDM4hep contributions to HSF Phoenix.</desc>
   <rect width="1200" height="250" fill="#101112"/>
-  <text x="24" y="40" fill="#ed5b3e" font-family="Menlo,monospace" font-size="14" letter-spacing="2">04 / OPEN WORK</text>
-  <text x="24" y="94" fill="#f1efe9" font-family="Futura,Avenir Next,sans-serif" font-size="36">Ideas are better when the work is visible.</text>
-  <text x="24" y="130" fill="#b9b7b1" font-family="Avenir Next,Arial,sans-serif" font-size="18">Public repositories for prototypes, research experiments, and practical systems.</text>
-  <path d="M24 158H1176" stroke="#343637"/>
+  <text x="24" y="40" fill="#ed5b3e" font-family="Menlo,monospace" font-size="14" letter-spacing="2">04 / OPEN SOURCE</text>
+  <text x="24" y="94" fill="#f1efe9" font-family="Futura,Avenir Next,sans-serif" font-size="36">Building in public. Contributing upstream.</text>
+  <text x="24" y="130" fill="#b9b7b1" font-family="Avenir Next,Arial,sans-serif" font-size="17">My repos span agentic commerce, security automation, scientific ranking, and analytics.</text>
+  <text x="24" y="157" fill="#b9b7b1" font-family="Avenir Next,Arial,sans-serif" font-size="17">Upstream work in HSF/phoenix includes event-display fixes and EDM4hep unit corrections.</text>
+  <path d="M24 184H1176" stroke="#343637"/>
   <g font-family="Menlo,monospace" font-size="12" letter-spacing="1.2">
-    <text x="24" y="196" fill="#ed5b3e">01</text><text x="56" y="196" fill="#f1efe9">AGENTIC COMMERCE</text>
-    <text x="324" y="196" fill="#ed5b3e">02</text><text x="356" y="196" fill="#f1efe9">SECURITY AUTOMATION</text>
-    <text x="674" y="196" fill="#ed5b3e">03</text><text x="706" y="196" fill="#f1efe9">SCIENTIFIC RANKING</text>
-    <text x="982" y="196" fill="#ed5b3e">04</text><text x="1014" y="196" fill="#f1efe9">APPLIED ANALYTICS</text>
+    <text x="24" y="220" fill="#ed5b3e">01</text><text x="56" y="220" fill="#f1efe9">PUBLIC PROJECTS</text>
+    <text x="324" y="220" fill="#ed5b3e">02</text><text x="356" y="220" fill="#f1efe9">HSF / PHOENIX</text>
+    <text x="674" y="220" fill="#ed5b3e">03</text><text x="706" y="220" fill="#f1efe9">EVENT DISPLAY</text>
+    <text x="982" y="220" fill="#ed5b3e">04</text><text x="1014" y="220" fill="#f1efe9">EDM4HEP</text>
   </g>
-  <path d="M24 220H1176" stroke="#343637"/><circle cx="1176" cy="220" r="4" fill="#ed5b3e"/>
 </svg>
