@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
   <title id="title">Malhar's GitHub activity and project snapshot</title>
-  <desc id="desc">December 2026 snapshot: 554 contributions in the last year, three HSF Phoenix pull requests, eight repositories in the AI and Developer Tools star list, and twelve stars. The list contains four Python, three TypeScript, and one Rust repository. A successful Lowlighter Metrics sync will add the live full-year commit calendar, topic icons, and deeper language analysis.</desc>
+  <desc id="desc">December 2026 snapshot: 556+ contributions in the last year, three HSF Phoenix pull requests, eight repositories in the AI and Developer Tools star list, and twelve stars. The list contains four Python, three TypeScript, and one Rust repository. A successful Lowlighter Metrics sync will add the live full-year commit calendar, topic icons, and deeper language analysis.</desc>
   <rect width="1200" height="460" fill="#101112"/>
   <rect x="14" y="14" width="1172" height="432" rx="5" fill="none" stroke="#343637"/>
   <path d="M28 38h28" stroke="#ed5b3e" stroke-width="3"/>
@@ -18,10 +18,10 @@
     <text x="46" y="171">PUBLIC ACTIVITY</text><text x="340" y="171">OPEN SOURCE</text><text x="634" y="171">CURATED STARS</text><text x="928" y="171">ALL STARS</text>
   </g>
   <g fill="#f1efe9" font-family="Futura,Avenir Next,Inter,Arial,sans-serif" font-size="29" font-weight="600">
-    <text x="46" y="210">554</text><text x="340" y="210">3 PRs</text><text x="634" y="210">8 repos</text><text x="928" y="210">12</text>
+    <text x="46" y="210">556+</text><text x="340" y="210">3 PRs</text><text x="634" y="210">8 repos</text><text x="928" y="210">12</text>
   </g>
   <g fill="#aaa8a2" font-family="Avenir Next,Inter,Arial,sans-serif" font-size="12">
-    <text x="116" y="207">contributions · last year</text><text x="423" y="207">HSF · Phoenix</text><text x="726" y="207">AI &amp; Developer Tools</text><text x="974" y="207">repositories starred</text>
+    <text x="46" y="224">contributions · last year</text><text x="340" y="224">HSF · Phoenix</text><text x="634" y="224">AI &amp; Developer Tools</text><text x="928" y="224">repositories starred</text>
   </g>
   <rect x="28" y="250" width="530" height="166" rx="4" fill="#151718" stroke="#303233"/>
   <rect x="578" y="250" width="594" height="166" rx="4" fill="#151718" stroke="#303233"/>
