@@ -22,7 +22,7 @@ jobs:
           template: classic
           base: header, activity, community, repositories
           config_display: large
-          filename: github-metrics.svg
+          filename: github-metrics-live.svg
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
           plugin_calendar: yes
