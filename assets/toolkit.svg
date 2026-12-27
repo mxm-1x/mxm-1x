@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Tools for the full build loop</title>
+  <desc id="desc">Malhar's working stack across AI and data, agents and APIs, and product interfaces.</desc>
+  <rect width="1200" height="340" fill="#101112"/>
+  <text x="24" y="38" fill="#ed5b3e" font-family="Menlo,monospace" font-size="14" letter-spacing="2">03 / TOOLCHAIN</text>
+  <text x="24" y="91" fill="#f1efe9" font-family="Futura,Avenir Next,sans-serif" font-size="38">Tools for the full build loop.</text>
+  <path d="M24 112H1176" stroke="#343637"/><circle cx="1176" cy="112" r="4" fill="#ed5b3e"/>
+  <g><rect x="24" y="137" width="366" height="160" rx="4" fill="#171819" stroke="#343637"/><rect x="24" y="137" width="3" height="160" fill="#ed5b3e"/><text x="46" y="169" fill="#ed5b3e" font-family="Menlo,monospace" font-size="13" letter-spacing="1.4">01 / AI + DATA</text><text x="46" y="211" fill="#f1efe9" font-family="Futura,Avenir Next,sans-serif" font-size="20">Python · pandas</text><text x="46" y="242" fill="#b9b7b1" font-family="Menlo,monospace" font-size="13">SCIKIT-LEARN · RDKIT · SQL</text><path d="M46 270H362" stroke="#343637"/></g>
+  <g><rect x="417" y="137" width="366" height="160" rx="4" fill="#171819" stroke="#343637"/><rect x="417" y="137" width="3" height="160" fill="#ed5b3e"/><text x="439" y="169" fill="#ed5b3e" font-family="Menlo,monospace" font-size="13" letter-spacing="1.4">02 / AGENTS + APIS</text><text x="439" y="211" fill="#f1efe9" font-family="Futura,Avenir Next,sans-serif" font-size="20">CrewAI · LangGraph</text><text x="439" y="242" fill="#b9b7b1" font-family="Menlo,monospace" font-size="13">FASTAPI · POLICY FLOWS · SQL</text><path d="M439 270H755" stroke="#343637"/></g>
+  <g><rect x="810" y="137" width="366" height="160" rx="4" fill="#171819" stroke="#343637"/><rect x="810" y="137" width="3" height="160" fill="#ed5b3e"/><text x="832" y="169" fill="#ed5b3e" font-family="Menlo,monospace" font-size="13" letter-spacing="1.4">03 / PRODUCT + UI</text><text x="832" y="211" fill="#f1efe9" font-family="Futura,Avenir Next,sans-serif" font-size="20">TypeScript · JavaScript</text><text x="832" y="242" fill="#b9b7b1" font-family="Menlo,monospace" font-size="13">REACT · NEXT.JS · DASH</text><path d="M832 270H1148" stroke="#343637"/></g>
+  <text x="24" y="326" fill="#777773" font-family="Menlo,monospace" font-size="11" letter-spacing="1.3">A PRACTICAL STACK, SHAPED BY THE WORK</text>
+</svg>
