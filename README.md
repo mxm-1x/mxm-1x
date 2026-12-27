@@ -31,6 +31,6 @@ I contribute to [HSF/phoenix](https://github.com/HSF/phoenix), including work on
 
 ### GitHub activity
 
-[View my contribution history](https://github.com/mxm-1x?tab=overview). The dashboard refreshes daily with a full-year commit calendar, in-depth language analysis, starred topic icons, language breakdowns from my star lists, and notable open-source contributions.
+[View my contribution history](https://github.com/mxm-1x?tab=overview). Once the GitHub Actions token is added, the dashboard refreshes daily with a full-year commit calendar, in-depth language analysis, starred topic icons, languages from my [AI & Developer Tools star list](https://github.com/stars/mxm-1x/lists/ai-developer-tools), and notable open-source contributions.
 
 <img src="github-metrics.svg" alt="Lowlighter Metrics: contribution history, full-year commit calendar, in-depth language analysis, starred topic icons, star-list languages, and notable open-source contributions" width="100%">
